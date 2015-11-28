@@ -13,4 +13,4 @@ In addition to a comprehensive C++ API, the GRT now also includes an easy-to-use
 You can find out more about the GUI [here](http://www.nickgillian.com/wiki/pmwiki.php/GRT/GUI).
 
 ##Reference
-You can find a full list of the main classes in the GRT on the [[references page|Reference.md]].  This provides a higher level description of the core classes in the GRT, including an overview of what the classes do, how they do it, the main advantages and disadvantages of using that class over a similar class, and some example code to demonstrate how to use the class.
+You can find a full list of the main classes in the GRT on the [[references page|Reference]].  This provides a higher level description of the core classes in the GRT, including an overview of what the classes do, how they do it, the main advantages and disadvantages of using that class over a similar class, and some example code to demonstrate how to use the class.
