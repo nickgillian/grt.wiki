@@ -1,7 +1,7 @@
 #Support Vector Machines (SVM)
 
 ##Description
-The Support Vector Machine (SVM) classifier is a powerful classifier that works well on a wide range of classification problems, particularly on more complex problems that other classifiers (such as the KNN, GMM or ANBC algorithms).
+The Support Vector Machine (SVM) classifier is a powerful classifier that works well on a wide range of classification problems, particularly on more complex problems that other classifiers (such as the KNN, GMM or ANBC algorithms) fail to solve.
 
 The SVM class provides a front end to the [[LIBSVM|http://www.csie.ntu.edu.tw/~cjlin/libsvm/]] library.
 
