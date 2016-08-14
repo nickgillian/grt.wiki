@@ -1,9 +1,9 @@
-#Hidden Markov Model (HMM)
+#Hidden Markov Model (Discrete)
 
 ##Description
 This class implements a Hidden Markov Model (HMM) classifier. 
 
-The GRT HMM algorithm lets you select between using a **Discrete HMM** or a **Continuous HMM**. This page demonstrates how to use a Discrete HMM. If you require a Continuous HMM, you should read the [[HMM Continuous|hmm_continuous]] tutorial.
+The GRT HMM algorithm lets you select between using a [[Discrete HMM|hmm_discrete]] or a [[Continuous HMM|hm_continuous]]. This page demonstrates how to use a Discrete HMM. If you require a Continuous HMM, you should read the [[HMM Continuous tutorial|hmm_continuous].
 
 Hidden Markov Models are powerful classifiers that work well on temporal classification problems when you have a large training dataset. If you only have a few training samples, then the GRT HMM Continuous can work better than the HMM Discrete. Alternatively, the GRT [[DTW|dtw]] algorithm might work better.
 
