@@ -16,4 +16,4 @@ You can find out more about the GUI [here](http://www.nickgillian.com/wiki/pmwik
 [[k-nearest neighbors (KNN) page|knn]]
 
 ##Reference
-You can find a full list of the main classes in the GRT on the [[references page|Reference]].  This provides a higher level description of the core classes in the GRT, including an overview of what the classes do, how they do it, the main advantages and disadvantages of using that class over a similar class, and some example code to demonstrate how to use the class.
+You can find a full list of the main classes in the GRT on the [[references page|reference]].  This provides a higher level description of the core classes in the GRT, including an overview of what the classes do, how they do it, the main advantages and disadvantages of using that class over a similar class, and some example code to demonstrate how to use the class.
