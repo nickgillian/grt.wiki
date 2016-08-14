@@ -21,4 +21,4 @@ The main limitation of the HMM algorithm is that the accuracy of the classifier 
 You should use the [[TimeSeriesClassificationData|timeseries_classification_data]] data structure to train the HMM classifier.
 
 ##Example
-[Discrete HMM Example|https://github.com/nickgillian/grt/blob/master/examples/ClassificationModulesExamples/HMMDiscreteExample/HMMDiscreteExample.cpp]]
+[[Discrete HMM Example|https://github.com/nickgillian/grt/blob/master/examples/ClassificationModulesExamples/HMMDiscreteExample/HMMDiscreteExample.cpp]]
