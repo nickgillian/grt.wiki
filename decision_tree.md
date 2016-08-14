@@ -19,3 +19,4 @@ The main limitation of the Decision Tree algorithm is that very large models wil
 You should use the [[ClassificationData data|classification_data]] structure to train the Decision Tree classifier.
 
 ##Example Code
+[[Decision Tree Example|https://github.com/nickgillian/grt/blob/master/examples/ClassificationModulesExamples/DecisionTreeExample/DecisionTreeExample.cpp]]
