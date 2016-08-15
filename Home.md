@@ -29,6 +29,12 @@ You can find out more about the GUI [here](http://www.nickgillian.com/wiki/pmwik
 * [[Support Vector Machine (SVM)|svm]]
 * [[Softmax|softmax]]
 
+###Regressifiers
+* [[LinearRegression|linear_regression]]
+* [[LogisticRegression| logistic_regression]]
+* [[MLP|mlp]]
+* [[MultidimensionalRegression|multidimensional_regression]]
+
 ##Reference
 You can find a full list of the main classes in the GRT on the [[references page|reference]].  
 
