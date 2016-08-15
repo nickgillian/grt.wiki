@@ -31,3 +31,6 @@ You can also use the ClassificationData to train the Multi-Layer Perceptron (MLP
 There are two key things you should know about the ClassificationData class.
 * You should set the number of input dimensions of your dataset before you try and add samples to the training dataset (see the example below for how to do this).
 * You should not use the class label of 0 when you add a new sample to your dataset. This is because the class label of 0 is reserved for the special null gesture class. This tutorial provides more information about the null gesture class. If you want to use the class label of 0, then you should call the ``setAllowNullGestureClass( true )`` function.
+
+##Example
+[[ClassificationData Example|https://github.com/nickgillian/grt/blob/master/examples/DatastructuresExamples/ClassificationDataExample/ClassificationDataExample.cpp]]
