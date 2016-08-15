@@ -30,3 +30,6 @@ You can find the doxygen generated documentation for the GRT [here](http://www.n
 * [[RandomForests | random_forests]]
 * [[Support Vector Machine (SVM)|svm]]
 * [[Softmax|softmax]]
+
+###Regressifiers
+* [[LinearRegression|linear_regression]]
