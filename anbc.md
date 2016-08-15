@@ -37,9 +37,11 @@ The main limitation of the ANBC algorithm is that, because it uses a Gaussian di
  <tr>
   <td> <img src="https://github.com/nickgillian/grt/blob/master/wiki/images/2class_xor_anbc.png" width="500"> </td> 
   <td> <img src="https://github.com/nickgillian/grt/blob/master/wiki/images/3class_donut_anbc.png" width="500"> </td> 
+ </tr>
+<tr>
 <td>3 class xor</td>
 <td>3 class donut</td>
- </tr>
+</tr>
 </table>
 
 ##Training Data Format
