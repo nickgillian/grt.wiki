@@ -4,7 +4,8 @@ The Multidimensional Regression class acts as a meta-algorithm for regression th
 
 <img src="https://github.com/nickgillian/grt/blob/master/wiki/images/md_regression.png" width="800">
 
-Multidimensional Regression: Multidimensional Regression is a meta-algorithm that allows several one-dimensional regression algorithms (such as Linear Regression), to be combined together to allow an M-dimensional input signal to be mapped to an N-dimensional signal. This works by training N separate regression algorithms (one for each dimension), each with an M-dimensional input. In this example, a 3-dimensional signal is mapped to a 2-dimensional output signal using the Multidimensional Regression meta-algorithm. MultidimensionalRegression.png
+**Multidimensional Regression:** Multidimensional Regression is a meta-algorithm that allows several one-dimensional regression algorithms (such as [[Linear Regression|linear_regression]]), to be combined together to allow an M-dimensional input signal to be mapped to an N-dimensional signal. This works by training N separate regression algorithms (one for each dimension), each with an M-dimensional input. In this example, a 3-dimensional signal is mapped to a 2-dimensional output signal using the Multidimensional Regression meta-algorithm.
+
 In addition to enabling one-dimensional regression algorithms (such as Linear Regression) to be used for mapping N-dimensional output signals, Multidimensional Regression can also be useful for multi-dimensional regression algorithms (such as Multi Layer Perceptron), as it enables you to train N separate MLP algorithms (one for each output signal), which might provide better mapping results than trying to train one MLP algorithm that can successfully map all N-dimensions at once.
 
 The Multidimensional Regression algorithm is a supervised learning algorithm that can be used for regression for any type of M-dimensional signal.
