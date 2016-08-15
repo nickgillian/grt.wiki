@@ -25,20 +25,16 @@ The ANBC algorithm is a very good algorithm to use for the classification of sta
 The main limitation of the ANBC algorithm is that, because it uses a Gaussian distribution to represent each class, it does not work well when the data you want to classify is not linearly separable and/or the data has a multimodal distribution. If this is the case with your data then you might want to try a [[Support Vector Machine|svm]] instead.
 
 ##Toy Data
-![XOR Data](https://github.com/nickgillian/grt/blob/master/wiki/images/2class_xor_anbc.png)
-
-<table align="center">
+<table border="0" align="center">
  <tr>
-  <td> <img src="https://github.com/nickgillian/grt/blob/master/wiki/images/3class_linsep_anbc.png" width="250"> </td> 
-  <td> <img src="https://github.com/nickgillian/grt/blob/master/wiki/images/3class_nonlinsep_anbc.png" width="250"> </td> 
+  <td> <img src="https://github.com/nickgillian/grt/blob/master/wiki/images/3class_linsep_anbc.png" width="500"> </td> 
+  <td> <img src="https://github.com/nickgillian/grt/blob/master/wiki/images/3class_nonlinsep_anbc.png" width="500"> </td> 
  </tr>
  <tr>
-  <td> <img src="https://github.com/nickgillian/grt/blob/master/wiki/images/3class_donut_anbc.png" width="250"> </td> 
-  <td> <img src="https://github.com/nickgillian/grt/blob/master/wiki/images/2class_xor_anbc.png" width="250"> </td> 
+  <td> <img src="https://github.com/nickgillian/grt/blob/master/wiki/images/3class_donut_anbc.png" width="500"> </td> 
+  <td> <img src="https://github.com/nickgillian/grt/blob/master/wiki/images/2class_xor_anbc.png" width="500"> </td> 
  </tr>
 </table>
-
-<img src="https://github.com/nickgillian/grt/blob/master/wiki/images/2class_xor_anbc.png" width="48">
 
 ##Training Data Format
 You should use the [[ClassificationData data|classification_data]] structure to train the ANBC classifier.
