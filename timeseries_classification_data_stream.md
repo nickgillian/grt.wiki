@@ -8,7 +8,9 @@ This class replaces the LabelledContinuousTimeSeriesClassificationData as of GRT
 ##Suitable Classification Algorithms
 The TimeSeriesClassificationDataStream data structure should be used to test the following GRT classification algorithms:
 
-* Dynamic Time Warping (DTW)
+* [[Dynamic Time Warping (DTW)|dtw]]
+* [[Discrete Hidden Markov Model (HMM) | hmm_discrete]]
+* [[Continuous Hidden Markov Model (HMM) | hmm_continuous]]
 
 ##Things To Know
 There are two key things you should know about the TimeSeriesClassificationDataStream class.
