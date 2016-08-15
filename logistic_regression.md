@@ -20,3 +20,4 @@ You should always enable scaling with Logistic Regression, as this will give you
 You should use the [[RegressionData|regression_data]] data structure to train the Logistic Regression algorithm.
 
 ##Example Code
+[[Logistic Regression Example|https://github.com/nickgillian/grt/blob/master/examples/RegressionModulesExamples/LogisticRegressionExample/LogisticRegressionExample.cpp]]
