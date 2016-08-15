@@ -27,6 +27,12 @@ The main limitation of the ANBC algorithm is that, because it uses a Gaussian di
 ##Toy Data
 ![XOR Data](https://github.com/nickgillian/grt/blob/master/wiki/images/2class_xor_anbc.png)
 
+<table align="center">
+ <tr>
+  <th> <img src="https://github.com/nickgillian/grt/blob/master/wiki/images/2class_xor_anbc.png" width="48"> </th> 
+ </tr>
+</table>
+
 <img src="https://github.com/nickgillian/grt/blob/master/wiki/images/2class_xor_anbc.png" width="48">
 
 ##Training Data Format
