@@ -35,4 +35,4 @@ You can find the doxygen generated documentation for the GRT [here](http://www.n
 * [[LinearRegression|linear_regression]]
 * [[LogisticRegression| logistic_regression]]
 * [[MLP|mlp]]
-* [[MultidimensionalRegression|multidimensional_regression]]
+* [[MultidimensionalRegression|md_regression]]
