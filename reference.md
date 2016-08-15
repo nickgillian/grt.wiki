@@ -33,3 +33,4 @@ You can find the doxygen generated documentation for the GRT [here](http://www.n
 
 ###Regressifiers
 * [[LinearRegression|linear_regression]]
+* [[LogisticRegression| logistic_regression]]
