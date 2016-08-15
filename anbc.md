@@ -24,6 +24,11 @@ The ANBC algorithm is a very good algorithm to use for the classification of sta
 ##Disadvantages
 The main limitation of the ANBC algorithm is that, because it uses a Gaussian distribution to represent each class, it does not work well when the data you want to classify is not linearly separable and/or the data has a multimodal distribution. If this is the case with your data then you might want to try a [[Support Vector Machine|svm]] instead.
 
+##Toy Data
+![XOR Data](https://github.com/nickgillian/grt/blob/master/wiki/images/2class_xor_anbc.png)
+
+<img src="https://github.com/nickgillian/grt/blob/master/wiki/images/2class_xor_anbc.png" width="48">
+
 ##Training Data Format
 You should use the [[ClassificationData data|classification_data]] structure to train the ANBC classifier.
 
