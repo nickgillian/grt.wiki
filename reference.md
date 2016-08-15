@@ -6,8 +6,27 @@ You can find the doxygen generated documentation for the GRT [here](http://www.n
 * [GUI](http://www.nickgillian.com/wiki/pmwiki.php/GRT/GUI)
 
 ##Data Structures
-* [ClassificationData](http://www.nickgillian.com/wiki/pmwiki.php/GRT/ClassificationData)
-* [TimeSeriesClassificationData](http://www.nickgillian.com/wiki/pmwiki.php/GRT/TimeSeriesClassificationData)
-* [TimeSeriesClassificationDataStream](http://www.nickgillian.com/wiki/pmwiki.php/GRT/TimeSeriesClassificationDataStream)
-* [RegressionData](http://www.nickgillian.com/wiki/pmwiki.php/GRT/RegressionData)
-* [UnlabelledData](http://www.nickgillian.com/wiki/pmwiki.php/GRT/UnlabelledData)
+* [[Vector|vector]]
+* [[Matrix|matrix]]
+* [[VectorFloat|vector_float]]
+* [[MatrixFloat|matrix_float]]
+* [[ClassificationData|classification_data]]
+* [[TimeSeriesClassificationData|timeseries_classification_data]]
+* [[TimeSeriesClassificationDataStream|timeseries_classification_data_stream]]
+* [[RegressionData|regression_data]]
+* [[UnlabelledData|unlabelled_data]]
+
+###Classifiers
+* [[Adaboost|adaboost]]
+* [[Adaptive Naive Bayes Classifier (ANBC)|anbc]]
+* [[Bootstrap Aggregator (BAG)|bag]]
+* [[Decision Tree|decision_tree]]
+* [[Dynamic Time Warping (DTW)|dtw]]
+* [[Gaussian Mixture Models (GMM)|gmm]]
+* [[Hidden Markov Models (HMM Discrete)|hmm_discrete]]
+* [[Hidden Markov Models (HMM Continuous)|hmm_continuous]]
+* [[K-Nearest Neighbors (KNN)|knn]]
+* [[MinDist| mindist]]
+* [[RandomForests | random_forests]]
+* [[Support Vector Machine (SVM)|svm]]
+* [[Softmax|softmax]]
