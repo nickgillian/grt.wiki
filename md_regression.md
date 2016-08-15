@@ -25,4 +25,4 @@ You should always enable scaling with Multidimensional Regression, as this will 
 You should use the [[RegressionData|regression_data]] data structure to train the Multidimensional Regression algorithm.
 
 ##Example Code
-[[Multidimensional Regression|md_regression]]
+[[Multidimensional Regression|https://github.com/nickgillian/grt/blob/master/examples/RegressionModulesExamples/MultidimensionalRegressionExample/MultidimensionalRegressionExample.cpp]]
