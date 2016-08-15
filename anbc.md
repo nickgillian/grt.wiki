@@ -29,7 +29,12 @@ The main limitation of the ANBC algorithm is that, because it uses a Gaussian di
 
 <table align="center">
  <tr>
-  <th> <img src="https://github.com/nickgillian/grt/blob/master/wiki/images/2class_xor_anbc.png" width="48"> </th> 
+  <td> <img src="https://github.com/nickgillian/grt/blob/master/wiki/images/3class_linsep_anbc.png" width="250"> </td> 
+  <td> <img src="https://github.com/nickgillian/grt/blob/master/wiki/images/3class_nonlinsep_anbc.png" width="250"> </td> 
+ </tr>
+ <tr>
+  <td> <img src="https://github.com/nickgillian/grt/blob/master/wiki/images/3class_donut_anbc.png" width="250"> </td> 
+  <td> <img src="https://github.com/nickgillian/grt/blob/master/wiki/images/2class_xor_anbc.png" width="250"> </td> 
  </tr>
 </table>
 
