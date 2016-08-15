@@ -33,7 +33,7 @@ You can find out more about the GUI [here](http://www.nickgillian.com/wiki/pmwik
 * [[LinearRegression|linear_regression]]
 * [[LogisticRegression| logistic_regression]]
 * [[MLP|mlp]]
-* [[MultidimensionalRegression|multidimensional_regression]]
+* [[MultidimensionalRegression|md_regression]]
 
 ##Reference
 You can find a full list of the main classes in the GRT on the [[references page|reference]].  
