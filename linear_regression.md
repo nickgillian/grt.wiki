@@ -17,7 +17,7 @@ The main limitation of the Linear Regression algorithm is that the mapping needs
 You should always enable scaling with Linear Regression, as this will give you much better results.
 
 ##Training Data Format
-You should use the [[RegressionData|regressiong_data]] data structure to train the Linear Regression algorithm.
+You should use the [[RegressionData|regression_data]] data structure to train the Linear Regression algorithm.
 
 ##Example Code
 [[LinearRegression Example|https://github.com/nickgillian/grt/blob/master/examples/RegressionModulesExamples/LinearRegressionExample/LinearRegressionExample.cpp]]
