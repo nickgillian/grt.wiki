@@ -44,6 +44,13 @@ The main limitation of the ANBC algorithm is that, because it uses a Gaussian di
 </tr>
 </table>
 
+The images above show the ANBC algorithm applied to four basic datasets.  These datasets highlight several strengths and weaknesses for the ANBC algorithm.
+
+* **3 class linearly separable:** the ANBC algorithm has no problem for this type of multiclass linearly separable task.
+* **3 class nonlinearly separable:** this type of problem raises some challenges for the ANBC algorithm, as the Gaussian model is not able to generalize to this type of data.
+* **XOR:** the ANBC algorithm completely fails for this type of problem, this is due to the algorithm's assumption that the distribution generating the data is uni-modal.
+* **3 class Donut**: the ANBC algorithm can generalize for this type of problem.  At first, this might be surprising, because the problem is clearly not linearly separable. However, to the ANBC algorithm, this data is linearly separable, due to the Gaussian distribution at the core of the algorithm. Measuring the data from some central point results in the red class having a low (squared) distance to the central point, with the green and blue classes having much larger (squared) distances.  This is exactly what the Gaussian model is doing, hence why the data is linearly separable for the ANBC algorithm.
+
 ##Training Data Format
 You should use the [[ClassificationData data|classification_data]] structure to train the ANBC classifier.
 
