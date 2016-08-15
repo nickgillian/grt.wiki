@@ -1,3 +1,5 @@
 + [Home](https://github.com/nickgillian/grt/wiki)
 + [Reference](https://github.com/nickgillian/grt/wiki/reference)
+- [Data Structures](https://github.com/nickgillian/grt/wiki/reference#data-structures)
+- [Classification Modules](https://github.com/nickgillian/grt/wiki/reference#classifiers)
 + [API](http://nickgillian.com/grt/api/0.2.0/)
