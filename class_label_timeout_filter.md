@@ -12,7 +12,7 @@ In the ALL_CLASS_LABELS filterMode, after the debounce mode has been activated, 
 
 The timeoutDuration and filterMode parameters can be set using the ``setTimeoutDuration(double timeoutDuration)`` and ``setFilterMode(UINT filterMode)`` methods.
 
-The Class Label Timeout Filter module is part of the GRT post-processing modules.
+The Class Label Timeout Filter module is part of the GRT [[post-processing modules | https://github.com/nickgillian/grt/wiki/reference#postprocessing]].
 
 ##Advantages
 The Class Label Timeout Filter is a useful post-processing module for debouncing gestures in a continuous stream of data.
