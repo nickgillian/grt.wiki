@@ -12,5 +12,5 @@ The LowPassFilter is good for removing a small amount of high frequency noise fr
 ##Disadvantages
 Given that this filter is only a first-order filter, it may not give you a step enough cutoff frequency for the application you need. If this is the case then you may want to try a [[Moving Average Filter|moving_average_filter]] or [[Double Moving Average Filter|double_moving_average_filter]] instead.
 
-##Example Code
+##Example
 [[Low Pass Filter Example|https://github.com/nickgillian/grt/blob/master/examples/PreprocessingModulesExamples/LowPassFilterExample/LowPassFilterExample.cpp]]
