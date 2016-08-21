@@ -1,7 +1,7 @@
 #Moving Average Filter
 
 ##Description
-The MovingAverageFilter implements a low pass moving average filter. The MovingAverageFilter is part of the Preprocessing Modules.
+The MovingAverageFilter class implements a low pass moving average filter. The MovingAverageFilter is part of the Preprocessing Modules.
 
 ![MovingAverageFilter](https://github.com/nickgillian/grt/blob/master/wiki/images/moving_average_filter_example_1.png)
 An example of a signal (sine wave + random noise) filtered using a moving average filter. The red signal is the original signal + noise, the green signal is the filtered signal using a moving average filter with a window size of 5, and the blue signal is the filtered signal using a moving average filter with a window size of 20.
