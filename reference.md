@@ -41,6 +41,7 @@ You can find the doxygen generated documentation for the GRT [here](http://www.n
 * [[FFT|fft]]
 * [[FFT Features|fft_features]]
 * [[KMeans Quantizer|kmeans_quantizer]]
+* [[Movement Index|movement_index]]
 
 ###Pre Processing
 * [[Moving Average Filter|moving_average_filter]]
