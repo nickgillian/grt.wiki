@@ -13,6 +13,7 @@ Before you use the KMeansQuantizer, you need to train a quantization model. To d
 The KMeansQuantizer class is part of the [[Feature Extraction Modules | https://github.com/nickgillian/grt/wiki/reference#feature-extraction]].
 
 ![KMeansQuantizer](https://github.com/nickgillian/grt/blob/master/wiki/images/kmeans_quantizer_example_1.png)
+An example of running the KMeansQuantizer on an example dataset. The quantizer was trained using the same dataset with the number of clusters parameter set to 10. The top figure shows the example data used as input to the quantizer. The bottom figure shows the output of the quantizer (the quantized output is a value between [0 9]).
 
 ##Example
 [[KMeansQuantizer Example|https://github.com/nickgillian/grt/blob/master/examples/FeatureExtractionModules/KMeansQuantizerExample/KMeansQuantizerExample.cpp]]
