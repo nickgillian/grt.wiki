@@ -27,15 +27,16 @@ You can find the doxygen generated documentation for the GRT [here](http://www.n
 * [[Hidden Markov Models (HMM Continuous)|hmm_continuous]]
 * [[K-Nearest Neighbors (KNN)|knn]]
 * [[MinDist| mindist]]
-* [[RandomForests | random_forests]]
+* [[Random Forests | random_forests]]
 * [[Support Vector Machine (SVM)|svm]]
 * [[Softmax|softmax]]
 
 ###Regressifiers
-* [[LinearRegression|linear_regression]]
-* [[LogisticRegression| logistic_regression]]
+* [[Linear Regression|linear_regression]]
+* [[Logistic Regression| logistic_regression]]
 * [[MLP|mlp]]
-* [[MultidimensionalRegression|md_regression]]
+* [[Multidimensional Regression|md_regression]]
 
 ###PreProcessing
-* [[MovingAverageFilter|moving_average_filter]]
+* [[Moving Average Filter|moving_average_filter]]
+* [[Double Moving Average Filter|double_moving_average_filter]]
