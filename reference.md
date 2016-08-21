@@ -43,6 +43,7 @@ You can find the doxygen generated documentation for the GRT [here](http://www.n
 * [[KMeans Quantizer|kmeans_quantizer]]
 * [[Movement Index|movement_index]]
 * [[Movement Trajectory Features|movement_trajectory]]
+* [[PCA|pca]]
 
 ###Pre Processing
 * [[Moving Average Filter|moving_average_filter]]
