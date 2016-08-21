@@ -21,3 +21,5 @@ You should use the [[RegressionData|regression_data]] data structure to train th
 
 ##Example Code
 [[LinearRegression Example|https://github.com/nickgillian/grt/blob/master/examples/RegressionModulesExamples/LinearRegressionExample/LinearRegressionExample.cpp]]
+
+<iframe src="https://github.com/nickgillian/grt/blob/master/examples/RegressionModulesExamples/LinearRegressionExample/LinearRegressionExample.cpp"></iframe>
