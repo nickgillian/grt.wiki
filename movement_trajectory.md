@@ -8,6 +8,7 @@ The MovementTrajectoryFeatures algorithm works as follows:
 * The buffer is segmented into K equal windows and the centroid of each window is computed
 
 The features are then computed using these K * N centroids, there are 5 possible feature modes to choose from these are:
+
 1. **CENTROID_VALUE:**
 In this feature mode, the features are simply the centroid values. The feature vector size will therefore be K * N (where K is the number of centroids and N is the number of input dimensions).
 
