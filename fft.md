@@ -13,7 +13,7 @@ where M is equal to the FFT Window Size / 2. These values will be concatenated i
 
 The FFT class is part of the [[Feature Extraction Modules | https://github.com/nickgillian/grt/wiki/reference#featureextraction]].
 
-![FFT](https://github.com/nickgillian/grt/blob/master/wiki/images/fft_example_1.png)
+![FFT](https://github.com/nickgillian/grt/blob/master/wiki/images/fft_example_1.jpg)
 An example showing the output (magnitude data only) of the FFT Feature Extraction module. The input to the FFT consisted of a 100Hz sine wave signal, this is why you can see a large peak in the FFT magnitude data at a frequency value of 100. Note that the FFT Window size for this example was set to 256, this is why you can see the frequencies 'spill' into the surrounding frequency bins around 100Hz, setting the FFT Window size value to a larger window size (for instance 4096, 8192, etc.) would result in a much more accurate FFT analysis, although this would be more computationally expensive.
 
 ##Applications
