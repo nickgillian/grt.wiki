@@ -12,7 +12,7 @@ Before you use the KMeansQuantizer, you need to train a quantization model. To d
 
 The KMeansQuantizer class is part of the [[Feature Extraction Modules | https://github.com/nickgillian/grt/wiki/reference#feature-extraction]].
 
-![KMeansQuantizer](https://github.com/nickgillian/grt/blob/master/wiki/images/kmeans_quantizer_example_1.png)
+![KMeansQuantizer](https://github.com/nickgillian/grt/blob/master/wiki/images/kmeans_quantizer_example_1.jpg)
 
 ##Example
 [[KMeansQuantizer Example|https://github.com/nickgillian/grt/blob/master/examples/FeatureExtractionModules/KMeansQuantizerExample/KMeansQuantizerExample.cpp]]
