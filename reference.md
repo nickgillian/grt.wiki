@@ -36,3 +36,6 @@ You can find the doxygen generated documentation for the GRT [here](http://www.n
 * [[LogisticRegression| logistic_regression]]
 * [[MLP|mlp]]
 * [[MultidimensionalRegression|md_regression]]
+
+###PreProcessing
+* [[MovingAverageFilter|moving_average_filter]]
