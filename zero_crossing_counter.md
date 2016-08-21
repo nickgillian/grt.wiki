@@ -5,7 +5,9 @@ The ZeroCrossingCounter class counts the number of zero crossings that occur in 
 * zero-crossing count: the number of times the derivative of the input signal crosses zero within the buffer
 * zero-crossing magnitude: the absolute sum of the input signal at the locations where the derivative of the input signal crosses zero within the buffer
 
-The ZeroCrossingCounter can compute these features in two modes: **INDEPENDANT_FEATURE_MODE** or **COMBINED_FEATURE_MODE**. 
+The ZeroCrossingCounter can compute these features in two modes: 
+1. **INDEPENDANT_FEATURE_MODE**
+2. **COMBINED_FEATURE_MODE**
 
 In INDEPENDANT_FEATURE_MODE the zero-crossing count and zero-crossing magnitude features will be computed independently for each of the N dimensions in the input signal. 
 
