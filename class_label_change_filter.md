@@ -5,6 +5,8 @@ The Class Label Change Filter module signals when the predicted output of a clas
 
 The Class Label Change Filter module is part of the GRT [[post-processing modules | https://github.com/nickgillian/grt/wiki/reference#postprocessing]].
 
+![ClassLabelChangeFilter](https://github.com/nickgillian/grt/blob/master/wiki/images/class_label_change_filter.jpg)
+
 ##Advantages
 The Class Label Change Filter is a useful post-processing module which signals when the predicted output of a classifier changes.
 
