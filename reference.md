@@ -48,3 +48,4 @@ You can find the doxygen generated documentation for the GRT [here](http://www.n
 
 ###Post Processing
 * [[Class Label Filter|class_label_filter]]
+* [[Class Label Change Filter|class_label_change_filter]]
