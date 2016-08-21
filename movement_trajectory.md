@@ -9,10 +9,9 @@ The MovementTrajectoryFeatures algorithm works as follows:
 
 The features are then computed using these K * N centroids, there are 5 possible feature modes to choose from these are:
 1. **CENTROID_VALUE:**
-
 In this feature mode, the features are simply the centroid values. The feature vector size will therefore be K * N (where K is the number of centroids and N is the number of input dimensions).
-2. **NORMALIZED_CENTROID_VALUE:**
 
+2. **NORMALIZED_CENTROID_VALUE:**
 In this feature mode, the features are the centroid values, normalized by the minimum and maximum centroid values to a new range of [0 1]. The feature vector size will therefore be K * N (where K is the number of centroids and N is the number of input dimensions).
 
 3. **CENTROID_DERIVATIVE:**
