@@ -40,3 +40,4 @@ You can find the doxygen generated documentation for the GRT [here](http://www.n
 ###PreProcessing
 * [[Moving Average Filter|moving_average_filter]]
 * [[Double Moving Average Filter|double_moving_average_filter]]
+* [[Low Pass Filter|low_pass_filter]]
