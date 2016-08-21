@@ -39,6 +39,7 @@ You can find the doxygen generated documentation for the GRT [here](http://www.n
 
 ###Feature Extraction
 * [[FFT|fft]]
+* [[FFT Features|fft_features]]
 
 ###Pre Processing
 * [[Moving Average Filter|moving_average_filter]]
