@@ -37,7 +37,7 @@ You can find the doxygen generated documentation for the GRT [here](http://www.n
 * [[MLP|mlp]]
 * [[Multidimensional Regression|md_regression]]
 
-###PreProcessing
+###Pre Processing
 * [[Moving Average Filter|moving_average_filter]]
 * [[Double Moving Average Filter|double_moving_average_filter]]
 * [[Low Pass Filter|low_pass_filter]]
@@ -45,3 +45,6 @@ You can find the doxygen generated documentation for the GRT [here](http://www.n
 * [[Derivative|derivative]]
 * [[Dead Zone |dead_zone]]
 * [[Savitzky-Golay Filter|savitzky_golay_filter]]
+
+###Post Processing
+* [[Class Label Filter|class_label_filter]]
