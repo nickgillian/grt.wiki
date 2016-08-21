@@ -3,7 +3,7 @@
  - [Data Structures](https://github.com/nickgillian/grt/wiki/reference#data-structures)
  - [Classification Modules](https://github.com/nickgillian/grt/wiki/reference#classifiers)
  - [Regression Modules](https://github.com/nickgillian/grt/wiki/reference#regressifiers)
- - [Feature Extraction Modules](https://github.com/nickgillian/grt/wiki/reference#featureextraction)
+ - [Feature Extraction Modules](https://github.com/nickgillian/grt/wiki/reference#feature-extraction)
  - [Pre Processing Modules](https://github.com/nickgillian/grt/wiki/reference#preprocessing)
  - [Post Processing Modules](https://github.com/nickgillian/grt/wiki/reference#postprocessing)
 + [API](http://nickgillian.com/grt/api/0.2.0/)
