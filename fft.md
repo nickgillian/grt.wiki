@@ -19,3 +19,5 @@ An example showing the output (magnitude data only) of the FFT Feature Extractio
 ##Applications
 The FFT module is good at converting a signal from the time domain to the frequency domain. This is useful as a number of powerful features can then be extracted from the frequency domain signals, such as the fundamental frequency of the signal, the centroid, the fundamental frequency/signal ratio, etc.. These additional features are not computed by the FFT module itself, the FFT module should therefore be used with the FFTFeatures module, or you could easily write your own custom FFT feature extraction module if you need specific features extracted from the FFT signal.
 
+##Example
+[[FFT Example|https://github.com/nickgillian/grt/blob/master/examples/FeatureExtractionModules/FFTExample/FFTExample.cpp]]
