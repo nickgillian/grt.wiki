@@ -3,7 +3,7 @@
 ##Description
 The LowPassFilter class implements a first-order infinite-impulse-response (IIR) low pass filter. The LowPassFilter is part of the [[Preprocessing Modules | https://github.com/nickgillian/grt/wiki/reference#preprocessing]].
 
-![LowPassFilter](https://github.com/nickgillian/grt/blob/master/wiki/images/low_pass_filter_example_1.png)
+![LowPassFilter](https://github.com/nickgillian/grt/blob/master/wiki/images/low_pass_filter_example_1.jpg)
 An example of a signal (sine wave at 0.1Hz, 0.5Hz, 1Hz, 2Hz, 4Hz and 8Hz) filtered using a low pass filter. The cutoff frequency of the filter is set to 2Hz. The red signal is the raw signal and the green signal is the filtered signal. The signal and filtered data was generated using the [[example code below|low_pass_filter#example]].
 
 ##Advantages
