@@ -44,6 +44,7 @@ You can find the doxygen generated documentation for the GRT [here](http://www.n
 * [[Movement Index|movement_index]]
 * [[Movement Trajectory Features|movement_trajectory]]
 * [[PCA|pca]]
+* [[Zero Crossing Counter|zero_crossing_counter]]
 
 ###Pre Processing
 * [[Moving Average Filter|moving_average_filter]]
