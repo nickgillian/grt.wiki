@@ -3,7 +3,7 @@
 ##Description
 The DeadZone class sets any values in the input signal that fall within the dead-zone region to zero. Any values outside of the dead-zone region will be offset by the dead zone's lower limit and upper limit. The DeadZone class is part of the [[Preprocessing Modules | https://github.com/nickgillian/grt/wiki/reference#preprocessing]].
 
-![DeadZone](https://github.com/nickgillian/grt/blob/master/wiki/images/dead_zone_example_1.png)
+![DeadZone](https://github.com/nickgillian/grt/blob/master/wiki/images/dead_zone_example_1.jpg)
 An example of using the DeadZone to remove the noise centered around the range [-0.15 0.15] from the input signal. The red signal in the image is the original input signal to the DeadZone, and the green signal is the output of the DeadZone. Note that the values outside of the dead-zone range are offset by the lower and upper limits of the DeadZone.
 
 ##Applications
