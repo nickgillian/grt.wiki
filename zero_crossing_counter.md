@@ -16,7 +16,7 @@ In COMBINED_FEATURE_MODE the zero-crossing count and zero-crossing magnitude fea
 
 The ZeroCrossingCounter class is part of the [[Feature Extraction Modules | https://github.com/nickgillian/grt/wiki/reference#feature-extraction]].
 
-![ZeroCrossingCounter](https://github.com/nickgillian/grt/blob/master/wiki/images/zero_crossing_counter_example_1.png)
+![ZeroCrossingCounter](https://github.com/nickgillian/grt/blob/master/wiki/images/zero_crossing_counter_example_1.jpg)
 An example of the features output from the ZeroCrossingCounter. This example shows a recording of a 3 dimensional accelerometer signal (top graph), you should be able to identify how the accelerometer was shaken 5 times. The first two shakes were short left (shake 1) then right (shake 2) shakes. The remaining 3 shakes were longer shakes, primarily in the X (shake 3), Y (shake 4), and Z (shake 5) axis. The mid and lower graphs show the output features from the ZeroCrossingCounter, with the mid graph showing the zero-crossing count features for the 3 input axis, and the bottom graph showing the zero-crossing magnitude values for the 3 input axis.
 
 ##Applications
