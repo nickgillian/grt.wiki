@@ -6,8 +6,14 @@ The KMeansQuantizer module quantizes an _N_-dimensional input vector to a 1-dime
 Before you use the KMeansQuantizer, you need to train a quantization model. To do this, you select the number of clusters you want your quantizer to have and then give it any training data in the following formats:
 * [[ClassificationData|classification_data]]
 * [[TimeSeriesClassificationData|timeseries_classification_data]]
-* [[TimeSeriesClassificationData|timeseries_classification_data]]
+* [[TimeSeriesClassificationDataStream|timeseries_classification_data_stream]]
 * [[UnlabelledData|unlabelled_data]]
 * [[MatrixFloat|matrix_float]]
 
-The KMeansQuantizer class is part of the Feature Extraction Modules.
+The KMeansQuantizer class is part of the [[Feature Extraction Modules | https://github.com/nickgillian/grt/wiki/reference#feature-extraction]].
+
+![KMeansQuantizer](https://github.com/nickgillian/grt/blob/master/wiki/images/kmeans_quantizer_example_1.png)
+
+##Example
+[[KMeansQuantizer Example|https://github.com/nickgillian/grt/blob/master/examples/FeatureExtractionModules/KMeansQuantizerExample/KMeansQuantizerExample.cpp]]
+
