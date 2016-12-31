@@ -3,7 +3,7 @@
 ##Description
 The Logistic Regression algorithm is a simple regression algorithm that can map an N-dimensional signal to a 1-dimensional signal.
 
-The Logistic Regression algorithm is a supervised learning algorithm that can be used for regression for any type of N-dimensional signal. If you want to use Logistic Regression for classification, then you should use the specific classification version: Logistic Regression Classifier.
+The Logistic Regression algorithm is a supervised learning algorithm that can be used for regression for any type of N-dimensional signal. If you want to use Logistic Regression for classification, then you should use the specific classification version: [Logistic Regression Classifier | softmax].
 
 The Logistic Regression algorithm is part of the GRT regression modules.
 
